@@ -1,7 +1,7 @@
 I use [a short AppleScript script](https://github.com/mhucka/devonthink-hacks/blob/main/write-uri-into-comments/run-urial-on-document.applescript) to write the `x-devonthink-item` URI of a DEVONthink Markdown document into the document's Finder comments, so that when the document is edited or viewed externally, it is possible to find its record in a DEVONthink database. The script is trigged by a DEVONthink Smart Rule that looks like this:
 
 <p align="center">
-    <img align="center" width="600px" src="https://github.com/mhucka/urial/raw/main/.graphics/finder-get-info-screenshot.png">
+    <img align="center" width="600px" src="https://github.com/mhucka/urial/raw/main/.graphics/smart-rule-screenshot.png">
 <p>
 
 The first part of the Smart Rule action writes the `x-devonthink-item` URI into the Finder comment shown by DEVONthink to the user; the second part is a short AppleScript that invokes [Urial](https://github.com/mhucka/urial). 
