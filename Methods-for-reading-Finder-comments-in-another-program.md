@@ -1,6 +1,7 @@
 Here are some methods for reading the Finder comment field on a file in macOS:
 
 * The Finder, using the Get Info command on a file.
+* My program [Urial](https://github.com/mhucka/urial) has an option to print the entire Finder comment, or alternatively, only the URIs found in the comment. To do that, use the `--print` option with a value of `comment` or `uri`.
 * [osxmetadata](https://github.com/RhetTbull/osxmetadata) is a command-line program written in Python that lets get and set values of various macOS metadata fields. To print the Finder comment of a file, you can do a command such as the following:
     ```
     osxmetadata -g findercomment /path/to/a/file
